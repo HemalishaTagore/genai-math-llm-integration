@@ -96,12 +96,11 @@ else:
 
 ### OUTPUT:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d81c1e78-2109-4067-9be1-5faec6b7e2c7" />
-
+<br>
 <img width="1605" height="60" alt="image" src="https://github.com/user-attachments/assets/bfb58bc2-fac4-4859-9857-f99db2fb9bec" />
 
 ### RESULT:
 Thus, the Python function for calculating the volume of a cylinder was successfully implemented and integrated with the LLM chat completion system using function-calling.
 
-### RESULT:
-Thus, the Python function for calculating the volume of a cylinder was successfully implemented and integrated with the LLM chat completion system using function-calling.
-
+### OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d81c1e78-2109-4067-9be1-5faec6b7e2c7" />
